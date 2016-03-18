@@ -4,7 +4,7 @@ Fuente de datos: https://catalogodatos.gub.uy/dataset/seccionales-policiales-mar
 
 # Conversión de ShapeFiles (.shp) a GeoJson:
 
-## Instalar Geospatial Data Abstraction Library (GDAL).
+## Instalar Geospatial Data Abstraction Library (GDAL):
 
 ### Linux
 $ sudo apt-get install gdal-bin
@@ -12,5 +12,5 @@ $ sudo apt-get install gdal-bin
 ### OSX
 brew install gdal
 
-## Conversión
+## Conversión:
 $ ogr2ogr -f GeoJSON -t_srs crs:84 seccionales.geojson seccionales.shp
