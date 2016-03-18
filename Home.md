@@ -7,10 +7,10 @@ Fuente de datos: https://catalogodatos.gub.uy/dataset/seccionales-policiales-mar
 ## Instalar Geospatial Data Abstraction Library (GDAL):
 
 ### Linux
-$ sudo apt-get install gdal-bin
+sudo apt-get install gdal-bin
 
 ### OSX
 brew install gdal
 
 ## Conversión:
-$ ogr2ogr -f GeoJSON -t_srs crs:84 seccionales.geojson seccionales.shp
+ogr2ogr -f GeoJSON -t_srs crs:84 seccionales.geojson seccionales.shp
