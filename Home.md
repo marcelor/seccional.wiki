@@ -6,7 +6,7 @@ Conversión de ShapeFiles (.shp) a GeoJson:
 
 ### Linux
 $ sudo apt-get install gdal-bin
-$ ogr2ogr -f GeoJSON -t_srs crs:84 bicicircuitos.geojson v_bi_bicicircuitos.shp
+$ ogr2ogr -f GeoJSON -t_srs crs:84 seccionales.geojson seccionales.shp
 
 ### OSX
 brew install gdal
