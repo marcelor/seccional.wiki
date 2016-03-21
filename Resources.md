@@ -1,0 +1,1 @@
+http://blog.thematicmapping.org/2012/11/how-to-minify-geojson-files.html
